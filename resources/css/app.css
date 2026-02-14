@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Hanken Grotesk', system-ui, sans-serif;
+
+    --color-black: #060606;
+
+    --max-w-content: 986px;
+
+
+
+}
+
+:root {
+    --font-size-2xs: 10px;
+}
+
+.text-2xs {
+    font-size: var(--font-size-2xs);
+}
